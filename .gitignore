@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+venv_adv/
+
+# VS Code
+.vscode/
+
+# Models
+*.keras
+*.h5
+*.ckpt
+
+# Outputs
+results/
+captcha_output/
+
+# OS
+.DS_Store
+Thumbs.db
